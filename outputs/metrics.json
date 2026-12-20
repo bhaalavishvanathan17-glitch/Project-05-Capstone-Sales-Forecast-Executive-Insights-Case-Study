@@ -1,0 +1,15 @@
+{
+  "test_period": "2025-01 to 2025-12",
+  "model": {
+    "MAE": 21436.96,
+    "RMSE": 25261.19,
+    "MAPE_percent": 10.03
+  },
+  "seasonal_naive_baseline": {
+    "MAE": 20387.34,
+    "RMSE": 24611.23,
+    "MAPE_percent": 9.49
+  },
+  "beats_baseline_on_MAE": false,
+  "note": "One chronological 12-month holdout; illustrative synthetic dataset."
+}
